@@ -263,8 +263,9 @@ By combining customer behaviour, operational performance, financial analysis and
 
 Data Analyst | Python | SQL | Excel | Power BI
 
-- GitHub: https://github.com/shaikashraf2000
-- Project Repository: https://github.com/shaikashraf2000/Zippto-Night-Owl
+- **GitHub:** https://github.com/shaikashraf2000
+- **Project Repository:** https://github.com/shaikashraf2000/Zippto-Night-Owl
+- **LinkedIn:** [Shaik Ashraf](https://www.linkedin.com/in/shaik-ashraf-830156275/)
 
 ---
 
